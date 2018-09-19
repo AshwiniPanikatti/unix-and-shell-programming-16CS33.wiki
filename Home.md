@@ -5,7 +5,11 @@ options:
 1. --sort
 
 2. -a
+
+
 option description:
+
+
 1. --sort :WORD
               sort by WORD instead of name: none (-U), size (-S), time (-t),
               version (-v), extension (-X)
@@ -13,6 +17,7 @@ option description:
 2. -a  :do not ignore entries starting with .
 
 
+![](https://github.com/AshwiniPanikatti/unix-and-shell-programming-16CS33/blob/master/Screenshot%20(24).png)
 
 output description:
 
